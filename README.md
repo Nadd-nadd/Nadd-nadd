@@ -1,5 +1,6 @@
 
-<p align="center">
+<p align=center>
+$$\color{#ffffff}PLS\ \color{#ffe6f4}GUYS\ \color{#ffd4f8}DECO\ \color{#ed8cdd}MY\ \color{#ffb0dd}TRE\color{#ff9cd4}EE⟶$$ <a href="https://decomytree.net/t/pbtw3S">🎄</a> 
 <img src="https://files.catbox.moe/xyktip.png" width="1000" >
 </p>
 
