@@ -1,8 +1,8 @@
 
 <p align=center>
 $$\color{#ffffff}PLS\ \color{#ffe6f4}GUYS\ \color{#ffd4f8}DECO\ \color{#ed8cdd}MY\ \color{#ffb0dd}TR\color{#ff9cd4}EE⟶$$ <a href="https://decomytree.net/t/pbtw3S">🎄</a> 
- $$\color{#ffffff}+\ \color{#ffe6f4}MY\ \color{#ffd4f8}FRIEND'S!⟶$$ <a href="https://decomytree.net/t/jg2MAU">💌</a> 
-$$\color{#ffffff}+\ \color{#ffe6f4}SIGN\ \color{#ffd4f8}MY\ \color{#ed8cdd}WALL⟶$$ <a href="https://walloftext.co/Nadnad">🧱</a> 
+ $$\color{#ffffff}+\ \color{#ffe6f4}MY\ \color{#ffd4f8}FRIEND'S!⟶$$ <a href="https://decomytree.net/t/jg2MAU">💌</a> ; <a href="https://decomytree.net/t/npdcdbmd">😸</a> ; <a href="https://decomytree.net/t/wtgxuM">🍀</a> ; <a href="https://decomytree.net/t/cXBcTf">✨</a>
+$$\color{#ffe6f4}SIGN\ \color{#ffd4f8}MY\ \color{#ed8cdd}WALL\ \color{#ed8cdd}TOO⟶$$ <a href="https://walloftext.co/Nadnad">🧱</a> 
 <img src="https://files.catbox.moe/xyktip.png" width="1000" >
 </p>
 
