@@ -38,7 +38,9 @@ $$\color{#ffffff}꒰১\ \color{#ffffff}I'm\ \color{#ffe6f4}5\color{#ffd1eb}te\c
 
 $$\color{#ffffff}꒰১\ \color{#ffffff}I'm\ \color{#ffe6f4}an\ \color{#ffd1eb}INTP-A,\ \color{#ffb0dd}sp9w1\ \color{#ff9cd4}wi\color{#ffb0dd}th\ \color{#ffd1eb}945\ \color{#ffe6f4}tri\color{#ffffff}type\ \color{#ffe6f4}/\color{#ffd1eb}trif\color{#ffb0dd}ix!\ \color{#ffb0dd}໒꒱$$
 
-$$\color{#ffffff}꒰১\ \color{#ffffff}I'm\ \color{#ffe6f4}a\ \color{#ffe6f4}snow\ \color{#ffd1eb}leo\color{#ffb0dd}pard\ \color{#ff9cd4}+tiger\ \color{#ffb0dd}ke\color{#ffd1eb}mo\color{#ffe6f4}no\color{#ffffff}mi\color{#ffe6f4}mi\ \color{#ffe6f4}also\ \color{#ffe6f4}a\ \color{#ffd1eb}fur\ \color{#ffb0dd}ry\ \color{#ff9cd4}and\ \color{#ffb0dd}oth\color{#ffd1eb}er\ \color{#ffe6f4}kin.\ \color{#ffffff}I'm\ \color{#ffe6f4}a\ \color{#ffd1eb}tiger/snow\ \color{#ffb0dd}leopard\ \color{#ff9cd4}irl!\ \color{#ffb0dd}I\ \color{#ffd1eb}lack\ \color{#ffd1eb}gear\ \color{#ffe6f4}(for\ \color{#ffffff}now..)\ \color{#ffffff}໒꒱$$
+$$\color{#ffffff}꒰১\ \color{#ffffff}I'm\ \color{#ffe6f4}a\ \color{#ffe6f4}snow\ \color{#ffd1eb}leo\color{#ffb0dd}pard\ \color{#ff9cd4}+tiger\ \color{#ffb0dd}ke\color{#ffd1eb}mo\color{#ffe6f4}no\color{#ffffff}mi\color{#ffe6f4}mi.\ \color{#ffe6f4}໒꒱$$ 
+
+$$\color{#ffffff}꒰১\ \color{#ffe6f4}Also\ \color{#ffe6f4}a\ \color{#ffd1eb}fur\ \color{#ffb0dd}ry\ \color{#ff9cd4}and\ \color{#ffb0dd}oth\color{#ffd1eb}er\ \color{#ffe6f4}kin.\ \color{#ffffff}I'm\ \color{#ffe6f4}a\ \color{#ffd1eb}tiger/snow\ \color{#ffb0dd}leopard\ \color{#ff9cd4}irl!\ \color{#ffb0dd}I\ \color{#ffd1eb}lack\ \color{#ffd1eb}gear\  \color{#ffd1eb}tho..\ \color{#ffe6f4}(for\ \color{#ffffff}now..)\ \color{#ffffff}໒꒱$$
 
 $$\color{#ffffff}꒰১\  \color{#ffffff}I\ \color{#ffe6f4}love\ \color{#ffd1eb}sha\color{#ffb0dd}ri\color{#ff9cd4}ng\ \color{#ffb0dd}stu\color{#ffd1eb}ff..\ \color{#ffe6f4}Tal\color{#ffffff}ki\color{#ffe6f4}ng\ \color{#ffd1eb}ab\color{#ffb0dd}out\ \color{#ff9cd4}some\color{#ffb0dd}thi\color{#ffd1eb}ng\ \color{#ffe6f4}I\ \color{#ffffff}li\color{#ffe6f4}ke\ \color{#ffd1eb}is\ \color{#ffb0dd}my\ \color{#ff9cd4}love\ \color{#ffb0dd}lan\color{#ffd1eb}gu\color{#ffffff}age!\ \color{#ffffff}໒꒱$$
 
