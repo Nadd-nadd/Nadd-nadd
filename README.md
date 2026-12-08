@@ -85,24 +85,15 @@ $$\color{#ffffff}+\ \color{#ffe6fb}a\ \color{#ffd4f8}bu\color{#ed8cdd}nch\ \colo
 
 $$\color{#ffffff}𖹭\ \color{#ffe6f4}Nar\color{#ffd1eb}rat\color{#ffb0dd}or\ \color{#ff9cd4}-\ \color{#ffb0dd}Fi\color{#ffd1eb}ght\ \color{#ffe6f4}Cl\color{#ffffff}ub\ \color{#ffe6f4}𖹭$$
 
-$$\color{#ffffff}✦\ \color{#ffe6f4}Bl\color{#ffd1eb}ue\ \color{#ffb0dd}-\ \color{#ff9cd4}Av\color{#ffb0dd}A\ \color{#ffd1eb}+\ \color{#ffe6f4}Av\color{#ffffff}MC\ \color{#ffe6f4}✦$$
-
-$$\color{#ffffff}𖹭\ \color{#ffe6fb}Pur\color{#ffd1eb}ple\ \color{#ffb0dd}-\ \color{#ff9cd4}Av\color{#ffb0dd}A\ \color{#ffd1eb}+\ \color{#ffe6f4}Av\color{#ffffff}MC\ \color{#ffe6f4}𖹭$$
-
-$$\color{#ffffff}✦\ \color{#ffe6f4}Re\color{#ffd1eb}d\ \color{#ffb0dd}-\ \color{#ff9cd4}Av\color{#ffb0dd}A\ \color{#ffd1eb}+\ \color{#ffe6f4}Av\color{#ffffff}MC\ \color{#ffe6f4}✦$$
+$$\color{#ffffff}✦\ \color{#ffe6fb}Pur\color{#ffd1eb}ple\ \color{#ffb0dd}-\ \color{#ff9cd4}Av\color{#ffb0dd}A\ \color{#ffd1eb}+\ \color{#ffe6f4}Av\color{#ffffff}MC\ \color{#ffe6f4}✦$$
 
 $$\color{#ffffff}𖹭\ \color{#ffe6f4}Ma\color{#ffd1eb}fu\color{#ffb0dd}yu\ \color{#ff9cd4}As\color{#ffb0dd}ahi\color{#ffd1eb}na\ \color{#ffe6f4}-\ \color{#ffffff}PJ\color{#ffe6f4}SK\ \color{#ffd1eb}𖹭$$
-
-$$\color{#ffffff}𖹭\ \color{#ffe6f4}Bo\color{#ffd1eb}Ja\color{#ffb0dd}ck\ \color{#ff9cd4}Hor\color{#ffb0dd}se\color{#ffd1eb}man\ \color{#ffe6f4}-\ \color{#ffffff}Bo\color{#ffe6f4}Ja\color{#ffd1eb}ck\ \color{#ffb0dd}Hors\color{#ff9cd4}em\color{#ffb0dd}man\ \color{#ffd1eb}𖹭$$
 
 $$\color{#ffffff}✦\ \color{#ffe6f4}Si\color{#ffd1eb}mon\ \color{#ffb0dd}Hen\color{#ff9cd4}rik\color{#ffb0dd}ss\color{#ffd1eb}on\ \color{#ffe6f4}-\ \color{#ffffff}Cr\color{#ffe6f4}y\ \color{#ffd1eb}Of\ \color{#ffb0dd}Fe\color{#ff9cd4}ar\ \color{#ffb0dd}✦$$
 
 $$\color{#ffffff}𖹭\ \color{#ffe6f4}Kats\color{#ffd1eb}uki\ \color{#ffb0dd}Ba\color{#ff9cd4}ku\color{#ffb0dd}go \color{#ffe6f4}-\ \color{#ffffff}M\color{#ffe6f4}H\color{#ffd1eb}A\  \color{#ffb0dd}𖹭$$
 
-
-$$\color{#ffffff}✦\ \color{#ffe6f4}Izu\color{#ffd1eb}ku\ \color{#ffb0dd}Mi\color{#ff9cd4}dor\color{#ffb0dd}iya \color{#ffe6f4}-\ \color{#ffffff}M\color{#ffe6f4}H\color{#ffd1eb}A\  \color{#ffb0dd}✦$$
-
-$$\color{#ffffff}𖹭\ \color{#ffe6f4}Moe\color{#ffd1eb}ne\color{#ffb0dd}lla\ \color{#ffe6f4}-\ \color{#ffffff}A\ \color{#ffe6f4}Re\color{#ffd1eb}Ge\color{#ffb0dd}ct\ \color{#ffb0dd}𖹭$$
+$$\color{#ffffff}✦\ \color{#ffe6f4}Moe\color{#ffd1eb}ne\color{#ffb0dd}lla\ \color{#ffe6f4}-\ \color{#ffffff}A\ \color{#ffe6f4}Re\color{#ffd1eb}Ge\color{#ffb0dd}ct\ \color{#ffb0dd}✦$$
 
 
 
