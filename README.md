@@ -117,16 +117,16 @@ $$\color{#ffffff}✦\ \color{#ffffff}I\ \color{#ffe6f4}te\color{#ffd1eb}nd\ \col
 </p>
 
 <p align="center">
-$$\color{#ffffff}✦\ \color{#ffffff}I'm\ \color{#ffe6f4}di\color{#ffd1eb}ag\color{#ffb0dd}nos\color{#ff9cd4}ed\ \color{#ffb0dd}wi\color{#ffd1eb}th\ \color{#ffe6f4}au\color{#ffffff}ti\color{#ffe6f4}sm\ \color{#ffe6f4}(+su\color{#ffffff}spe\color{#ffe6f4}cted\ \color{#ffd1eb}anxie\color{#ffd1eb}ty)\ \color{#ffd1eb}Pls\ \color{#ffb0dd}be\ \color{#ff9cd4}pat\color{#ffb0dd}ie\color{#ffe6f4}nt,\ \color{#ffffff}I\ \color{#ffe6f4}may\ \color{#ff9cd4}ta\color{#ffb0dd}ke\ \color{#ffd1eb}some\ \color{#ffe6f4}ti\color{#ffffff}me\ \color{#ffe6f4}to\ \color{#ffd1eb}pr\color{#ffb0dd}oce\color{#ff9cd4}ss\ \color{#ffb0dd}in\color{#ffd1eb}for\color{#ffe6f4}ma\color{#ffffff}ti\color{#ffe6f4}on..\ \color{#ffe6f4}✦$$
+$$\color{#ffffff}✦\ \color{#ffffff}I'm\ \color{#ffe6f4}di\color{#ffd1eb}ag\color{#ffb0dd}nos\color{#ff9cd4}ed\ \color{#ffb0dd}wi\color{#ffd1eb}th\ \color{#ffe6f4}au\color{#ffffff}ti\color{#ffe6f4}sm\ \color{#ffe6f4}(+su\color{#ffffff}spe\color{#ffe6f4}cted\ \color{#ffd1eb}ADHD\ \color{#ffd1eb}&\ \color{#ffd1eb}depression)\ \color{#ffd1eb}Pls\ \color{#ffb0dd}be\ \color{#ff9cd4}pat\color{#ffb0dd}ie\color{#ffe6f4}nt,\ \color{#ffffff}I\ \color{#ffe6f4}may\ \color{#ff9cd4}ta\color{#ffb0dd}ke\ \color{#ffd1eb}some\ \color{#ffe6f4}ti\color{#ffffff}me\ \color{#ffe6f4}to\ \color{#ffd1eb}pr\color{#ffb0dd}oce\color{#ff9cd4}ss\ \color{#ffb0dd}in\color{#ffd1eb}for\color{#ffe6f4}ma\color{#ffffff}ti\color{#ffe6f4}on..\ \color{#ffe6f4}✦$$
 </p>
 
 
 <p align="center">
-$$\color{#ffffff}✦\ \color{#ffffff}I\ \color{#ffe6f4}usu\color{#ffd1eb}ally\ \color{#ffb0dd}get\ \color{#ff9cd4}very\ \color{#ffb0dd}qu\color{#ffd1eb}iet\ \color{#ffe6f4}-\ \color{#ffffff}I\ \color{#ffe6f4}get\ \color{#ffd1eb}more\ \color{#ffb0dd}talka\color{#ffd1eb}tive\ \color{#ffe6f4}on\color{#ffffff}ce\ \color{#ffe6f4}I\ \color{#ffd1eb}get\ \color{#ffb0dd}com\color{#ff9cd4}for\color{#ffb0dd}ta\color{#ffd1eb}ble!\ \color{#ffd1eb}✦$$
+$$\color{#ffffff}✦\ \color{#ffffff}I\ \color{#ffe6f4}usu\color{#ffd1eb}ally\ \color{#ffb0dd}stay\ \color{#ff9cd4}very\ \color{#ffb0dd}qu\color{#ffd1eb}iet\ \color{#ffe6f4}-\ \color{#ffffff}I\ \color{#ffe6f4}get\ \color{#ffd1eb}more\ \color{#ffb0dd}talka\color{#ffd1eb}tive\ \color{#ffe6f4}on\color{#ffffff}ce\ \color{#ffe6f4}I\ \color{#ffd1eb}get\ \color{#ffb0dd}com\color{#ff9cd4}for\color{#ffb0dd}ta\color{#ffd1eb}ble!\ \color{#ffd1eb}✦$$
 </p>
 
 <p align="center">
-$$\color{#ffffff}✦\ \color{#ffffff}I\ \color{#ffe6f4}al\color{#ffd1eb}mo\color{#ffb0dd}st\ \color{#ff9cd4}nev\color{#ffb0dd}er\ \color{#ffd1eb}start\ \color{#ffe6f4}con\color{#ffffff}vos. \color{#ffe6f4}It's\ \color{#ffd1eb}pre\color{#ffb0dd}tty\ \color{#ff9cd4}aw\color{#ffb0dd}kwa\color{#ffd1eb}rd\ \color{#ffe6f4}for\ \color{#ffffff}me..\ \color{#ffffff}✦$$
+$$\color{#ffffff}✦\ \color{#ffffff}I\ \color{#ffe6f4}al\color{#ffd1eb}mo\color{#ffb0dd}st\ \color{#ff9cd4}nev\color{#ffb0dd}er\ \color{#ffd1eb}start\ \color{#ffe6f4}con\color{#ffffff}vos. \color{#ffe6f4}I\ \color{#ffd1eb}also\ \color{#ffb0dd}tend\ \color{#ff9cd4}to\ \color{#ffb0dd}iso\color{#ffd1eb}late\ \color{#ffe6f4}to\ \color{#ffffff}regen\color{#ffe6f4}erate\ \color{#ffd1eb}my\ \color{#ffb0dd}energy..\ \color{#ff9cd4}✦$$
   </p>
 
 <p algin=center>
