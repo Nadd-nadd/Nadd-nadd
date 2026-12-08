@@ -1,7 +1,7 @@
 
 <p align=center>
 $$\color{#ffffff}PLS\ \color{#ffe6f4}GUYS\ \color{#ffd4f8}DECO\ \color{#ed8cdd}MY\ \color{#ffb0dd}TR\color{#ff9cd4}EE⟶$$ <a href="https://decomytree.net/t/pbtw3S">🎄</a> 
- $$\color{#ffffff}+\ \color{#ffe6f4}MY\ \color{#ffd4f8}FRIEND'S!⟶$$ <a href="https://decomytree.net/t/jg2MAU">💌</a> ; <a href="https://decomytree.net/t/npdcdbmd">😸</a> ; <a href="https://decomytree.net/t/wtgxuM">🍀</a> ; <a href="https://decomytree.net/t/cXBcTf">✨</a>
+ $$\color{#ffffff}+\ \color{#ffe6f4}MY\ \color{#ffd4f8}FRIEND'S!⟶$$ <a href="https://decomytree.net/t/jg2MAU">💌</a> ; <a href="https://decomytree.net/t/npdcdbmd">😸</a> ; <a href="https://colormytree.me/2026/01KB9QX7011ME006SQDWH9BF2D">🍀</a> ; <a href="https://decomytree.net/t/cXBcTf">✨</a>
 $$\color{#ffe6f4}SIGN\ \color{#ffd4f8}MY\ \color{#ed8cdd}WALL\ \color{#ed8cdd}TOO⟶$$ <a href="https://walloftext.co/Nadnad">🧱</a> 
 <img src="https://files.catbox.moe/xyktip.png" width="1000" >
 </p>
@@ -38,7 +38,7 @@ $$\color{#ffffff}꒰১\ \color{#ffffff}I'm\ \color{#ffe6f4}5\color{#ffd1eb}te\c
 
 $$\color{#ffffff}꒰১\ \color{#ffffff}I'm\ \color{#ffe6f4}an\ \color{#ffd1eb}INTP-A,\ \color{#ffb0dd}sp9w1\ \color{#ff9cd4}wi\color{#ffb0dd}th\ \color{#ffd1eb}945\ \color{#ffe6f4}tri\color{#ffffff}type\ \color{#ffe6f4}/\color{#ffd1eb}trif\color{#ffb0dd}ix!\ \color{#ffb0dd}໒꒱$$
 
-$$\color{#ffffff}꒰১\ \color{#ffffff}I'm\ \color{#ffe6f4}a\ \color{#ffe6f4}snow\ \color{#ffd1eb}le\color{#ffb0dd}op\color{#ff9cd4}ard\ \color{#ffb0dd}ke\color{#ffd1eb}mo\color{#ffe6f4}no\color{#ffffff}mi\color{#ffe6f4}mi\ \color{#ffe6f4}+\ \color{#ffd1eb}I\ \color{#ffb0dd}plan\ \color{#ff9cd4}on\ \color{#ffb0dd}be\color{#ffd1eb}co\color{#ffe6f4}ming\ \color{#ffffff}a\ \color{#ffe6f4}fu\color{#ffd1eb}rry!\ \color{#ffb0dd}I\ \color{#ff9cd4}don't\ \color{#ffb0dd}have\ \color{#ffd1eb}any\ \color{#ffd1eb}gear\ \color{#ffe6f4}yet\ \color{#ffffff}tho..\ \color{#ffffff}໒꒱$$
+$$\color{#ffffff}꒰১\ \color{#ffffff}I'm\ \color{#ffe6f4}a\ \color{#ffe6f4}snow\ \color{#ffd1eb}leo\color{#ffb0dd}pard\ \color{#ff9cd4}+tiger\ \color{#ffb0dd}ke\color{#ffd1eb}mo\color{#ffe6f4}no\color{#ffffff}mi\color{#ffe6f4}mi\ \color{#ffe6f4}also\ \color{#ffe6f4}a\ \color{#ffd1eb}fur\ \color{#ffb0dd}ry\ \color{#ff9cd4}and\ \color{#ffb0dd}oth\color{#ffd1eb}er\ \color{#ffe6f4}kin.\ \color{#ffffff}I'm\ \color{#ffe6f4}a\ \color{#ffd1eb}tiger/snow\ \color{#ffb0dd}leopard\ \color{#ff9cd4}irl!\ \color{#ffb0dd}I\ \color{#ffd1eb}lack\ \color{#ffd1eb}gear\ \color{#ffe6f4}(for\ \color{#ffffff}now..)\ \color{#ffffff}໒꒱$$
 
 $$\color{#ffffff}꒰১\  \color{#ffffff}I\ \color{#ffe6f4}love\ \color{#ffd1eb}sha\color{#ffb0dd}ri\color{#ff9cd4}ng\ \color{#ffb0dd}stu\color{#ffd1eb}ff..\ \color{#ffe6f4}Tal\color{#ffffff}ki\color{#ffe6f4}ng\ \color{#ffd1eb}ab\color{#ffb0dd}out\ \color{#ff9cd4}some\color{#ffb0dd}thi\color{#ffd1eb}ng\ \color{#ffe6f4}I\ \color{#ffffff}li\color{#ffe6f4}ke\ \color{#ffd1eb}is\ \color{#ffb0dd}my\ \color{#ff9cd4}love\ \color{#ffb0dd}lan\color{#ffd1eb}gu\color{#ffffff}age!\ \color{#ffffff}໒꒱$$
 
