@@ -14,7 +14,7 @@ $$\color{#ffffff}EVERY1\ \color{#ffe6f4}TYSM\ \color{#ffd4f8}FOR\ \color{#ed8cdd
 
 <a href="https://files.catbox.moe/v2m02y.png">♡</a> $$\color{#ffffff}Hi\ \color{#ffe6f4}my\ \color{#ffd4f8}cutie\ \color{#ffb0dd}boy!!\ \color{#ff9cd4}I\ \color{#ffb0dd}love\  \color{#ffd4f8}too\  \color{#ffe6f4}bud!!♡\  \color{#ffffff}I\ \color{#ffe6f4}gotta\ \color{#ffd4f8}kill\ \color{#ffb0dd}you\ \color{#ff9cd4}for\ \color{#ffb0dd}that\ \color{#ffd4f8}song\ \color{#ffe6f4}tho.\$$
 
-<a href="https://files.catbox.moe/c0ygqg.png">♡</a> $$\color{#ffffff}HAHSHSH\ \color{#ffe6f4}HI\ \color{#ffd4f8}CHANCEY\ \color{#ffb0dd}IM\ \color{#ff9cd4}SO\ \color{#ffb0dd}GLAD\  \color{#ffd4f8}TO\  \color{#ffe6f4}BE\  \color{#ffffff}UR\ \color{#ffe6f4}FRIEND\ \color{#ffd4f8}TOO!!\ \color{#ffb0dd}#🎰DUO\ \color{#ff9cd4}#NULLSCAPEDUO\ \color{#ffb0dd}MERRYCHRISTMASBRO♡$$
+<a href="https://files.catbox.moe/c0ygqg.png">♡</a> $$\color{#ffffff}HAHSHSH\ \color{#ffe6f4}HI\ \color{#ffd4f8}CHANCEY\ \color{#ffb0dd}IM\ \color{#ff9cd4}SO\ \color{#ffb0dd}GLAD\  \color{#ffd4f8}TO\  \color{#ffe6f4}BE\  \color{#ffffff}UR\ \color{#ffe6f4}FRIEND\ \color{#ffd4f8}TOO!!\ \color{#ffb0dd}HASHTAG🎰DUO\ \color{#ff9cd4}#HASHTAGNULLSCAPEDUO\ \color{#ffb0dd}MERRYCHRISTMASBRO♡$$
 
 <a href="https://files.catbox.moe/5zzg7t.png">♡</a> $$\color{#ffffff}HII\ \color{#ffe6f4}SAMSKY!!♡\ \color{#ffd4f8}Tysm\ \color{#ffb0dd}I\ \color{#ff9cd4}hope\ \color{#ffb0dd}u\  \color{#ffd4f8}have\  \color{#ffe6f4}fun\  \color{#ffffff}these\ \color{#ffe6f4}holidays\ \color{#ffd4f8}:3\ \color{#ffb0dd}Love\ \color{#ff9cd4}u!!♡\ \color{#ffb0dd}/p$$
 
