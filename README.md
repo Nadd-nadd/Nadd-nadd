@@ -1,6 +1,6 @@
 
 <p align=center>
-$$\color{#ffffff}EVERY1\ \color{#ffe6f4}TYSM\ \color{#ffd4f8}FOR\ \color{#ed8cdd}THE\ \color{#ffb0dd}WISHES\ \color{#ff9cd4}ON\ \color{#ffb0dd}MY\ \color{#ed8cdd}TREE!!\ \color{#ffd4f8}MERRY\ \color{#ffe6f4} CHRISTMAS!!\ $$ 
+$$\color{#ffffff}EVERY1\ \color{#ffe6f4}TYSM\ \color{#ffd4f8}FOR\ \color{#ffb0dd}THE\ \color{#ffd4f8}WISHES\ \color{#ffe6f4}ON\ \color{#ffffff}MY\ \color{#ffe6f4}TREE!!\ \color{#ffb0dd}MERRY\ \color{#ffe6f4}CHRISTMAS!!\ $$ 
 <img src="https://files.catbox.moe/xyktip.png" width="1000" >
 </p>
 
