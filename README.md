@@ -4,6 +4,39 @@ $$\color{#ffffff}EVERY1\ \color{#ffe6f4}TYSM\ \color{#ffd4f8}FOR\ \color{#ed8cdd
 <img src="https://files.catbox.moe/xyktip.png" width="1000" >
 </p>
 
+<div align="center">
+<details>
+<summary>   $$\color{#ffffff}Favo\color{#ffe6f4}urite\ \color{#ffd1eb}wishes\ \color{#ffb0dd}+replies!$$ </summary>
+
+<a href="https://files.catbox.moe/ryk304.png">♡</a> $$\color{#ffffff}HAII\ \color{#ffe6f4}FINN!!\ \color{#ffd4f8}I\ \color{#ffb0dd}LOVE\ \color{#ff9cd4}THIS\ \color{#ffb0dd}MSG\ \color{#ffd4f8}DUDE\$$
+
+<a href="https://files.catbox.moe/bpzgq6.png">♡</a> $$\color{#ffffff}IM\ \color{#ffe6f4}CRYING???\ \color{#ffd4f8}Im\ \color{#ffb0dd}so\ \color{#ff9cd4}fucking\ \color{#ffb0dd}scared.\  \color{#ffd4f8}Ily\  \color{#ffe6f4}too\  \color{#ffffff}buddy♡$$
+
+<a href="https://files.catbox.moe/v2m02y.png">♡</a> $$\color{#ffffff}Hi\ \color{#ffe6f4}my\ \color{#ffd4f8}cutie\ \color{#ffb0dd}boy!!\ \color{#ff9cd4}I\ \color{#ffb0dd}love\  \color{#ffd4f8}too\  \color{#ffe6f4}bud!!♡\  \color{#ffffff}I\ \color{#ffe6f4}gotta\ \color{#ffd4f8}kill\ \color{#ffb0dd}you\ \color{#ff9cd4}for\ \color{#ffb0dd}that\ \color{#ffd4f8}song\ \color{#ffe6f4}tho.\$$
+
+<a href="https://files.catbox.moe/c0ygqg.png">♡</a> $$\color{#ffffff}HAHSHSH\ \color{#ffe6f4}HI\ \color{#ffd4f8}CHANCEY\ \color{#ffb0dd}IM\ \color{#ff9cd4}SO\ \color{#ffb0dd}GLAD\  \color{#ffd4f8}TO\  \color{#ffe6f4}BE\  \color{#ffffff}UR\ \color{#ffe6f4}FRIEND\ \color{#ffd4f8}TOO!!\ \color{#ffb0dd}#🎰DUO\ \color{#ff9cd4}#NULLSCAPEDUO\ \color{#ffb0dd}MERRYCHRISTMASBRO♡$$
+
+<a href="https://files.catbox.moe/5zzg7t.png">♡</a> $$\color{#ffffff}HII\ \color{#ffe6f4}SAMSKY!!♡\ \color{#ffd4f8}Tysm\ \color{#ffb0dd}I\ \color{#ff9cd4}hope\ \color{#ffb0dd}u\  \color{#ffd4f8}have\  \color{#ffe6f4}fun\  \color{#ffffff}these\ \color{#ffe6f4}holidays\ \color{#ffd4f8}:3\ \color{#ffb0dd}Love\ \color{#ff9cd4}u!!♡\ \color{#ffb0dd}/p$$
+
+<a href="https://files.catbox.moe/5zzg7t.png">♡</a> $$\color{#ffffff}AWW\ \color{#ffe6f4}TYSMM!!♡\ \color{#ffd4f8}Vee\ \color{#ffb0dd}and\ \color{#ff9cd4}Cele\ \color{#ffb0dd}love\ \color{#ffd4f8}you\  \color{#ffe6f4}too\ \color{#ffffff}trust,\ \color{#ffe6f4}IM\ \color{#ffd4f8}ALSO\ \color{#ffb0dd}HAPPY\ \color{#ff9cd4}TO\ \color{#ffb0dd}HAVE\ \color{#ff9cd4}U\ \color{#ffb0dd}OOMFIE!!$$
+
+<a href="https://imgur.com/eGxxWYg">♡</a> $$\color{#ffffff}dzyn\ \color{#ffe6f4}dzyn\ \color{#ffd4f8}bompka\ \color{#ffb0dd}dzyndzyn\ \color{#ff9cd4}:3$$
+
+<a href="https://files.catbox.moe/ht1pi8.png">♡</a> $$\color{#ffffff}HII!!\ \color{#ffe6f4}JAX!!!!\ \color{#ffd4f8}WAVES!!\ \color{#ffb0dd}BACKKKK!!\ \color{#ff9cd4}('U')/$$
+
+<a href="https://files.catbox.moe/eyn6uq.png">♡</a> $$\color{#ffffff}HEYHEYY\ \color{#ffe6f4}TYYY!!\ \color{#ffd4f8}U\ \color{#ffb0dd}seem\ \color{#ff9cd4}to\ \color{#ffb0dd}be\ \color{#ffd4f8}so\  \color{#ffe6f4}cool..\ \color{#ffffff}be\ \color{#ffe6f4}my\ \color{#ffd4f8}oomf\ \color{#ffb0dd}maybe?👀👀👀\ \color{#ff9cd4}HMU\ \color{#ffb0dd}ON\ \color{#ffd4f8}ATA\ \color{#ffe6f4}IF\ \color{#ffffff}SO!!$$
+
+<a href="https://files.catbox.moe/x0h4qf.png">♡</a> $$\color{#ffffff}AAAAA\ \color{#ffe6f4}I\ \color{#ffd4f8}LOVE\ \color{#ffb0dd}THE\ \color{#ff9cd4}VOICE\ \color{#ffb0dd}MSG\ \color{#ffd4f8}ITS\  \color{#ffe6f4}SO\ \color{#ffffff}CUTE!!\ \color{#ffe6f4}TY\ \color{#ffd4f8}STRANGER\ \color{#ffb0dd}HAPPY\ \color{#ff9cd4}HOLIDAYS!!$$
+
+<a href="https://files.catbox.moe/oyew28.png">♡</a> <a href="https://files.catbox.moe/rvxfaq.png">♡</a> <a href="https://files.catbox.moe/cpdfnt.png">♡</a> <a href="https://files.catbox.moe/ttsm93.png">♡</a>
+$$\color{#ffffff}AWW\ \color{#ffe6f4}TYSMM\ \color{#ffd4f8}SHANTY,\ \color{#ffb0dd}GAJUSHI,\ \color{#ff9cd4}GATITA\ \color{#ffb0dd}AND\ \color{#ffd4f8}CHIYO!!\  \color{#ffe6f4}ALL\ \color{#ffffff}OF\ \color{#ffe6f4}UR\ \color{#ffd4f8}MSGS\ \color{#ffb0dd}ARE\ \color{#ffd4f8}SO\ \color{#ffe6f4}CUTESY!!♡$$
+
+$$\color{#ffffff}To\ \color{#ffe6f4}the\ \color{#ffd4f8}rest\ \color{#ffb0dd}that\ \color{#ff9cd4}wasn't\ \color{#ffb0dd}mentioned:\ \color{#ffd4f8}I've\  \color{#ffe6f4}read\ \color{#ffffff}ur\ \color{#ffe6f4}messages\ \color{#ff9cd4}and\ \color{#ffb0dd}I\ \color{#ffd4f8}cherish\ \color{#ffe6f4}every\ \color{#ffffff}single\ \color{#ffe6f4}one\ \color{#ffd4f8}of\ \color{#ffb0dd}them!!\ \color{#ff9cd4}TYSM\ \color{#ffb0dd}FOR\ \color{#ffd4f8}PARTICIPATING,\ \color{#ffe6f4}MERRY\ \color{#ffffff}CHRISTMAS\ \color{#ffe6f4}GUYS!!♡$$
+
+
+</details>
+</div>
+
 <p align="center">
 <img src="https://files.catbox.moe/ctjc7l.png" width="600" >
 </p>
