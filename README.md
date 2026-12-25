@@ -31,7 +31,9 @@ $$\color{#ffffff}EVERY1\ \color{#ffe6f4}TYSM\ \color{#ffd4f8}FOR\ \color{#ed8cdd
 <a href="https://files.catbox.moe/oyew28.png">♡</a> <a href="https://files.catbox.moe/rvxfaq.png">♡</a> <a href="https://files.catbox.moe/cpdfnt.png">♡</a> <a href="https://files.catbox.moe/ttsm93.png">♡</a>
 $$\color{#ffffff}AWW\ \color{#ffe6f4}TYSMM\ \color{#ffd4f8}SHANTY,\ \color{#ffb0dd}GAJUSHI,\ \color{#ff9cd4}GATITA\ \color{#ffb0dd}AND\ \color{#ffd4f8}CHIYO!!\  \color{#ffe6f4}ALL\ \color{#ffffff}OF\ \color{#ffe6f4}UR\ \color{#ffd4f8}MSGS\ \color{#ffb0dd}ARE\ \color{#ffd4f8}SO\ \color{#ffe6f4}CUTESY!!♡$$
 
-$$\color{#ffffff}To\ \color{#ffe6f4}the\ \color{#ffd4f8}rest\ \color{#ffb0dd}that\ \color{#ff9cd4}wasn't\ \color{#ffb0dd}mentioned:\ \color{#ffd4f8}I've\  \color{#ffe6f4}read\ \color{#ffffff}ur\ \color{#ffe6f4}messages\ \color{#ff9cd4}and\ \color{#ffb0dd}I\ \color{#ffd4f8}cherish\ \color{#ffe6f4}every\ \color{#ffffff}single\ \color{#ffe6f4}one\ \color{#ffd4f8}of\ \color{#ffb0dd}them!!\ \color{#ff9cd4}TYSM\ \color{#ffb0dd}FOR\ \color{#ffd4f8}PARTICIPATING,\ \color{#ffe6f4}MERRY\ \color{#ffffff}CHRISTMAS\ \color{#ffe6f4}GUYS!!♡$$
+$$\color{#ffffff}To\ \color{#ffe6f4}the\ \color{#ffd4f8}rest\ \color{#ffb0dd}that\ \color{#ff9cd4}wasn't\ \color{#ffb0dd}mentioned:\ \color{#ffd4f8}I've\  \color{#ffe6f4}read\ \color{#ffffff}ur\ \color{#ffe6f4}messages\ \color{#ff9cd4}and\ \color{#ffb0dd}I\ \color{#ffd4f8}cherish\ \color{#ffe6f4}every\ \color{#ffffff}single\ \color{#ffe6f4}one\ \color{#ffd4f8}of\ \color{#ffb0dd}them!!\
+
+\color{#ff9cd4}TYSM\ \color{#ffb0dd}FOR\ \color{#ffd4f8}PARTICIPATING,\ \color{#ffe6f4}MERRY\ \color{#ffffff}CHRISTMAS\ \color{#ffe6f4}GUYS!!♡$$
 
 
 </details>
